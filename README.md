@@ -1,12 +1,12 @@
 <div align="center">
 
-# ZYBERLANE PARTICLE LAB
+# ZYBERLANE MATTER
 
 ### Shape the unseen.
 
-Interactive particle systems and gesture-driven digital experiences, an experiment by Zyberlane.
+An experimental spatial particle environment shaped through movement, gestures and real-time interaction, an experiment by Zyberlane.
 
-[Live Experience](https://zyberlane-particle-lab.vercel.app) ·
+[Live Experience](https://zyberlane-matter.vercel.app) ·
 [Zyberlane](https://zyberlane.com)
 
 </div>
@@ -17,13 +17,13 @@ Interactive particle systems and gesture-driven digital experiences, an experime
 
 ## Overview
 
-Zyberlane Particle Lab is an interactive WebGL particle sculpture. Drag to look around, use phone motion for orientation-based viewing, or enable the camera so hand gestures such as point, pinch, open palm and fist reshape the particles.
+Zyberlane Matter is an interactive WebGL particle sculpture. Drag to look around, use phone motion for orientation-based viewing, or enable the camera so hand gestures such as point, pinch, open palm and fist reshape the particles.
 
 ## Project Details
 
 | | |
 |---|---|
-| Project | ZYBERLANE PARTICLE LAB |
+| Project | ZYBERLANE MATTER |
 | Category | Interactive particle systems and gesture-driven digital experiences |
 | Type | Original experiment |
 | An experiment by | Zyberlane |
@@ -46,7 +46,7 @@ WebGL, JavaScript and MediaPipe hand tracking.
 
 ## Live Experience
 
-[Visit Experience](https://zyberlane-particle-lab.vercel.app)
+[Visit Experience](https://zyberlane-matter.vercel.app)
 
 Camera features are optional and ask for browser permission. Hand depth is estimated, not measured.
 
